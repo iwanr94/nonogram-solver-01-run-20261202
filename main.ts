@@ -29,7 +29,7 @@ function budgetFor(area) {
   if (area <= 700) return 8000;
   if (area <= 1200) return 20000;
   if (area <= 2600) return 150000;
-  return 250000;
+  return 150000;
 }
 
 /** The clues of one line of cells (FILLED runs). */
